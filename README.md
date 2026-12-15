@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Hospital Admissions and Bed Occupancy Dashboard
 
 Hospital Admissions and Bed Occupancy Dashboard is a Python-based hospital operations analytics application. It explores admission patterns, bed occupancy, length of stay, department performance, and simple capacity scenarios through an interactive dashboard.
@@ -139,3 +140,6 @@ Hospital Admissions and Bed Occupancy Dashboard/
 ## Academic integrity and limitations
 
 The data is synthetic and its provenance should be acknowledged in coursework according to the instructor's requirements. The insights are descriptive, not clinical recommendations. The capacity simulator assumes observed demand stays constant and does not model staffing, patient acuity, or operational constraints. Review the formulas and explain the analysis in your own words before presenting.
+=======
+# HospitalAdmProject
+>>>>>>> 4fc9106d516f246cebd30f1585955332908a8751
