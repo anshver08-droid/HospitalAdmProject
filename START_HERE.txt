@@ -1,0 +1,11 @@
+HOSPITAL ADMISSIONS AND BED OCCUPANCY DASHBOARD - QUICK START
+
+1. Extract this ZIP and open the "Hospital Admissions and Bed Occupancy Dashboard" folder in VS Code.
+2. Open a terminal in that folder.
+3. Install dependencies: python -m pip install -r requirements.txt
+4. Run locally: uvicorn main:app --reload
+5. Open http://127.0.0.1:8000
+6. Run tests: python -m unittest discover -s tests -v
+
+For GitHub and Vercel deployment, follow README.md.
+The included hospital dataset is synthetic and must be described as synthetic in academic submissions.
